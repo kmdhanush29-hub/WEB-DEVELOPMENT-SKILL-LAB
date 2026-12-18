@@ -1,0 +1,6 @@
+{
+  "name": "Campus Complaint Ticket Categorizer",
+  "description": "AI-powered campus maintenance complaint management, automated categorization, urgency scoring, and department routing system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
